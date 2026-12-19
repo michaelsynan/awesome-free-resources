@@ -144,6 +144,7 @@ Many times new developers or desigers end up having to wear many hats. This _awe
 <br />
 
 ## Tools
+- [BestJSON](https://bestjson.com/): Free browser-local JSON formatting and validation for working with API response fixtures.
 - [MagicPattern](https://www.magicpattern.design/tools/css-backgrounds): Easily create pure CSS background patters.
 - [CSS Gradient](https://cssgradient.io): Tool that lets you create linear and radial CSS gradients.
 - [CSS Layout Generator](layout.bradwoods.io): Premade grid and flexbox layouts you can use or edit.
