@@ -144,16 +144,17 @@ Many times new developers or desigers end up having to wear many hats. This _awe
 <br />
 
 ## Tools
-- [MagicPattern](https://www.magicpattern.design/tools/css-backgrounds): Easily create pure CSS background patters.
+- [BrowserFrame](https://browserframe.com): Download customizable browser frames for screenshots and design drafts. 
 - [CSS Gradient](https://cssgradient.io): Tool that lets you create linear and radial CSS gradients.
 - [CSS Layout Generator](layout.bradwoods.io): Premade grid and flexbox layouts you can use or edit.
+- [Free Mockup](https://www.free-mockup.com/): Free mockups displaying your design or product in a variety of situations.
+- [LobbyClip Photo Layout](https://www.lobbyclip.com/): Combine two photos and export a PNG for free without an account. Separate AI video generation is paid.
+- [lukaszadam](https://lukaszadam.com/illustrations): Free CC0 illustrations by Lukasz Adam. 
+- [MagicPattern](https://www.magicpattern.design/tools/css-backgrounds): Easily create pure CSS background patters.
+- [Responsively](https://responsively.app): Tools for checking your sites accross multiple screen sizes for responsiveness. 
+- [Social Sizes](https://socialsizes.io/): Sizes of social media tools.
 - [socialsizes](https://socialsizes.io/): Correctly sized templates for all major social media platforms.
 - [Template.net](https://www.template.net/): Free templates for a variety of design and business uses. 
-- [Free Mockup](https://www.free-mockup.com/): Free mockups displaying your design or product in a variety of situations.
-- [lukaszadam](https://lukaszadam.com/illustrations): Free CC0 illustrations by Lukasz Adam. 
-- [Responsively](https://responsively.app): Tools for checking your sites accross multiple screen sizes for responsiveness. 
-- [BrowserFrame](https://browserframe.com): Download customizable browser frames for screenshots and design drafts. 
-- [Social Sizes](https://socialsizes.io/): Sizes of social media tools.
 <br />
 
 ## Youtube
